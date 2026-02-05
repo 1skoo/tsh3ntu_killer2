@@ -1,0 +1,12 @@
+.footer {
+  margin-top: auto;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer__text {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
